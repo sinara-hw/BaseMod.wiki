@@ -1,3 +1,16 @@
 This page documents modifications made to Sayma_AMC following release corresponding to PCB manufacturing [v2.0rc3] (https://github.com/sinara-hw/BaseMod/tree/v2.0rc3).
 
-Serial numbers are ____. 
+Serial numbers are as follows.
+
+1907180PW0007A0108
+1907180PW0007A0105
+1907180PW0007A0109
+1907180PW0007A0115
+1907180PW0007A0113
+1907180PW0007A0106
+1907180PW0007A0110
+1907180PW0007A0104
+1907180PW0007A0107
+1907180PW0007A0114
+1907180PW0007A0111
+1907180PW0007A0112
