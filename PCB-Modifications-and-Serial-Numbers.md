@@ -6,7 +6,7 @@ All boards are based on [v2.0rc3](https://github.com/sinara-hw/BaseMod/releases/
 | 101  | SB               |
 | 102  | CTI              |
 | 103  | SB               |
-| 104  | CTI              |
+| 104  | CTI (@PW)        |
 | 105  | CTI              |
 | 106  | CTI              |
 | 107  | CTI              |
@@ -17,7 +17,7 @@ All boards are based on [v2.0rc3](https://github.com/sinara-hw/BaseMod/releases/
 | 112  | SB               |
 | 113  | TH               |
 | 114  | SB               |
-| 115  | CTI              |
+| 115  | CTI (@PW)        |
 | 116  | SB               |
 
 ### 1907180PW0006A0101
